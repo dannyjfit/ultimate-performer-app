@@ -187,7 +187,7 @@ function tgPick(btn, ns) {
 function tgGenerate(ns, silent=false) {
   const s = _tgState[ns];
   const key = `${s.loc}_${s.days}`;
-  const days = TGPLANS[key]?.[s.level]?.[s.phase];
+  const days = TGPLANS[key]?.[s.goal]?.[s.level]?.[s.phase];
   if (!days) { if(!silent) alert('Plan not found — try different options.'); return; }
 
   if (!silent) {
